@@ -8,7 +8,7 @@ Para el 2016 proponemos de manera constante 2 espacios uno de charlas y otro de 
 * **Descripción**
  La convocatoria inicial contempla el publico objetivo del meetup MedJs, un meetup de desarrolladores entusiastas entorno al aprendizaje del lenguaje javascript, la lista de correos de RailsGirls de la versión del 2015 y la página de meetup de WhomenWhoCode como un espacio de colaboración y unión de voluntades y capacidades, para esto pedimos el apoyo a Medjs con el uso de la plataforma meetup para hacer la convocatoria. Un componente adicional con el que no contamos, fue la publicación de la convocatoria en un canal abierto de la alcaldía a través del portal Medellín Jóven, esta convocatoria atrajo 130 inscripciones adicionales. Para este taller solo pudimos recibir 50 cupos y llegaron 70 chicas al taller. Empleamos el primer taller para compartir metodologías y para avanzar en el uso de herramientas de comunicación y herramientas de colaboración para avanzar a lo largo del año.
 **Registro:** 
-Más información, fotos, la presentación usada en la charla y el resultado de este encuentro puede encontrarse en [Blog Primer Encuentro](http://pionerasdevelopers.github.io/first-class "Blog Primer Encuentro")
+Más información, fotos, la presentación usada en la charla y el resultado de este encuentro puede encontrarse en [Blog Primer Encuentro](http://pionerasdevelopers.github.io/first-class "Blog Primer Encuentro"){:target="_blank"}
 
 Link de interés como parte del seguimiento 
 + [Página de registro Meetup Medjs](https://www.meetup.com/MedellinJS/events/229645908/ "MeetUp Primer encuentro")
