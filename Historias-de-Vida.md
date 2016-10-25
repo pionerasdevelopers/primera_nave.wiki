@@ -1,0 +1,1 @@
+#Las Historias de vida como portadoras de claves importantes para la solución de la paradoja de inclusión y género en tecnología
