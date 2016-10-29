@@ -17,9 +17,13 @@ Al ingresar como administrador recibes un saludo con tu usuario y estás listo p
 Cuando ingresas como des-administrador puedes gestionar usuarios, crear campos y formularios y modificar las opciones de la página de pioneras.tupale.co
 Para ingresar como *des- administrador*
 
-1. Ubica el menú superior el enlace *Des-Administrador*
+1. Ubica en el menú superior el enlace *Des-Administrador*
 2. Navega los menú de campos, formularios, gestión de usuarios, opciones
+3. Puedes ingresar nuevos usuarios y administrar los permisos de estos usuarios
+
 ![Ingreso Des-Administrador](https://ia601500.us.archive.org/29/items/gif_tupale/ingreso_des_administradores.gif).
+
+Como Des-administrador tienes funciones y tambien deberes, recuerda ser muy responsable con la información que editas y compartir tus cambios en este repositorio. Esta construcción es de todas y de nosotras depende su avance y consolidación
 
  
 
