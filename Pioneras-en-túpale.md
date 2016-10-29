@@ -11,4 +11,15 @@ Para trabajar en la plataforma **pioneras.tupale.co** debes ingresar como admini
 3. Da click en el botón **ingresar**
 ![Ingreso Inicial](https://ia801500.us.archive.org/29/items/gif_tupale/ingreso_inicial.gif).
 
+Al ingresar como administrador recibes un saludo con tu usuario y estás listo para acceder a las opciones de **crear campos**, **crear formularios**,*configuración* y *gestión de usuarios*para acceder a estas opciones debes ingresar como *des-administrador*
+
+###2. Ingresar como des-administrador
+Cuando ingresas como des-administrador puedes gestionar usuarios, crear campos y formularios y modificar las opciones de la página de pioneras.tupale.co
+Para ingresar como *desadministrador*
+1. Ubica el menú superior el enlace *Des-Administrador*
+2. Navega los menú de campos, formularios, gestión de usuarios, opciones
+![Ingreso Des-Administrador](https://ia601500.us.archive.org/29/items/gif_tupale/ingreso_des_administradores.gif).
+
+ 
+
 
