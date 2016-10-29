@@ -25,6 +25,18 @@ Para ingresar como *des- administrador*
 
 Como Des-administrador tienes funciones y tambien deberes, recuerda ser muy responsable con la información que editas y compartir tus cambios en este repositorio. Esta construcción es de todas y de nosotras depende su avance y consolidación
 
+###3. Cambiar configuración 
+pioneras.tupale.co es una herramienta para crear herramientas, todo debe configurarse, parametrizarse y programarse a través de las herramientas que facilita la plataforma. Para la configuración inicial de imagen de la página principal para agregar el Logo el nombre y otros parámetros, como redes sociales
+
+*Para configurar la página principal*
+
+1. Accedemos al menú configuración ubicado en la barra de navegación superior 
+2. Cambiamos el logo, agregando una imágen y dando click en cambiar logo
+3. Cambiamos el nombre, el email, la dirección de twitter y facebook
+4. Damos click en el ícono guardar de cada item que hemos cambiado
+
+![Ingreso Des-Administrador](https://ia801500.us.archive.org/29/items/gif_tupale/3_configuracion_inicial.gif).
+
  
 
 
