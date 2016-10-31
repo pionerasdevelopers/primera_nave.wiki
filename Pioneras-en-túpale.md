@@ -35,7 +35,7 @@ pioneras.tupale.co es una herramienta para crear herramientas, todo debe configu
 3. Cambiamos el nombre, el email, la dirección de twitter y facebook
 4. Damos click en el ícono guardar de cada item que hemos cambiado
 
-![Configuración Inicial](https://ia801500.us.archive.org/29/items/gif_tupale/3_configuracion_inicial.gif)
+![Configuración Inicial](https://ia601500.us.archive.org/29/items/gif_tupale/3configuracion_inicial.gif)
 
  
 
