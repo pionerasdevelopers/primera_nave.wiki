@@ -3,6 +3,8 @@
 ##Intro
 Con el uso de esta plataforma buscamos consolidar una herramienta de creación conjunta, que acompañe los procesos de aprendizaje y contribuya al cierre de brechas en la adopción de herramientas y en la creación activa de tecnología, al tiempo que creamos una herramienta de autogestión y mapeo de valor que contribuya con datos abierto a la creación de una inteligencia colectiva que reúnan nuestros esfuerzos y los de otras comunidades, con esta documentación detallada buscamos contribuir para que miembros de la comunidad puedan y sepan emplear esta herramienta, y para que otros colectivos e iniciativas puedan hacer uso de ella.
 
+#Básico 
+##Ingreso
 ###1. Ingresar como administrador
 Para trabajar en la plataforma **pioneras.tupale.co** debes ingresar como administrador, si no tienes permisos de administrador puedes solicitarlos a pionerasdevelopers@gmail.com con tu nombre completo, nombre de usuario, cédula, contraseña que deseas usar y motivos que te llevan a participar de la construcción de esta plataforma. Recibirás un correo con tu nombre de usuario y la contraseña para ingresar y activaremos tu perfil como administrador, tambien puedes tener un perfil como editor para llenar los formularios privados y cualquier persona puede llenar los formularios públicos 
 
@@ -28,6 +30,8 @@ Para ingresar como *des- administrador*
 
 Como Des-administrador tienes funciones y tambien deberes, recuerda ser muy responsable con la información que editas y compartir tus cambios en este repositorio. Esta construcción es de todas y de nosotras depende su avance y consolidación
 
+##Configuración Básica
+
 ###3. Cambiar configuración 
 pioneras.tupale.co es una herramienta para crear herramientas, todo debe configurarse, parametrizarse y programarse a través de las herramientas que facilita la plataforma. Para la configuración inicial de imagen de la página principal para agregar el logo, el nombre, el slogan y otros parámetros como redes sociales
 
@@ -40,6 +44,7 @@ pioneras.tupale.co es una herramienta para crear herramientas, todo debe configu
 
 ![Configuración Inicial](https://ia601500.us.archive.org/29/items/gif_tupale/3configuracion_inicial.gif)
 
+##Trabajo Previa a la creación de campos y formularios
 ###Definir problema y estructura de datos
 Para optimizar el uso de la herramienta, primero debemos identificar y resolver un problema específico, la tecnología y el software son una extensión de nuestras capacidades humanas, con la programación de computadoras  buscamos automatizar procesos que de forma análoga nos resultan complicados o costosos, la identificación de un problema parte de la comprensión de todo aquello que se dificulta, que requiere ser mejorado o ejecutado con mayor eficiencia y eficacia.
 
@@ -57,6 +62,8 @@ Finalmente, **replanteamos** la estructura en función del modelo programático,
 
 ![Consolidado_datos](https://ia601500.us.archive.org/29/items/gif_tupale/consolidado_datos.gif)
 
+##Creación de campos y formularios
+
 ###Crear un campo
 Al definir la estructura y tener claro los datos que necesitamos podremos crear campos, grupos de campos y formularios con más confianza, igual es posible crearlos sin tener esto muy claro y actualizarlos con base en la prueba y error. Para crear un campo se puede hacer de dos formas, por la opción de *campos* o por la opción de administrar formularios, *Agregar o Quitar campos*, para esta sección vamos con la primera opción
 
@@ -66,17 +73,41 @@ Al definir la estructura y tener claro los datos que necesitamos podremos crear 
 2. Botón **Crear nuevo campo**
 3. Llenar las características del campo(previamente definidas en la tabla)
 4. Dar click en el botón *Grabar*
-5. **Para editar un campo** volver a la opción *Campo, buscar el campo y dar click en el ícono **Editar**
+5. **Para editar un campo** volver a la opción *Campo*, buscar el campo y dar click en el ícono **Editar**
 6. Dar click en el botón *Grabar* después de cada cambio
 
 ![Crear_campo](https://ia601500.us.archive.org/29/items/gif_tupale/crear_un_campo.gif)
 
 ###Crear un grupo de campo
+En el ejemplo anterior vemos una opción que está habilitada al crear un campo, es la opción de **Áreas o grupos de Campo** definir estas áreas nos permite crear posteriormente una mejor estructura en el manejo de los datos y contribuye a la organización del output, de la vista que verá el usuario.
+
+*Para crear grupos de campos*
+
+1. Ir al la opción *Campos*
+2. Arriba a la izquierda el botón *Modificar Áreas*
+3. Aparecen las áreas creadas y al final la opción *Agregar área*
+4. Llenamos el nombre y la descripción y damos guardar
+5. Se pueden borrar y tambien modificar dando click en cada texto y guardando los cambios
+
+![Crear área de campos](https://ia601500.us.archive.org/29/items/gif_tupale/crear_area_de_campo.gif)
 
 ###Crear un formulario
+Cómo parte final de este proceso básico, crearemos el formulario. Un formulario está compuesto por campos y áreas de campo, su finalidad es recolectar información específica, tambien pueden relacionarse diferentes formularios y anidarse unos en otros como veremos en la sección avanzada.
 
+*Para crear un formulario*
 
+1. Ingresar en el menú superior a la opción *Formularios*
+2. Hacer click en el botón *Crear Formulario*
+3. Llenas los campos respectivo
+4. Dar click en *Grabar*
+5. En el menú de formularios ubicar el formulario y dar click en *Editar*
+6. Agregar o quitar campos
+7. Seleccionar de la lista de campos creados o crear nuevos campos
 
+![](https://ia601500.us.archive.org/29/items/gif_tupale/crear_un_formulario.gif)
+
+#Avanzado 
+En esta sección veremos como se parametrizan los formularios para obtener una visión avanzada del resultado y otros elementos que acompañan el uso optimizado de la herramienta
  
 
 
