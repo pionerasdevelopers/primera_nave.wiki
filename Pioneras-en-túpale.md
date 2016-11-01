@@ -51,7 +51,11 @@ Para optimizar el uso de la herramienta, primero debemos identificar y resolver 
 
 3. Identificamos los elementos que contienen estos perfiles y los separamos en datos para crear una matriz
 
+![Estructura de datos](https://ia601500.us.archive.org/29/items/gif_tupale/estructura_de_datos.gif)
 
+4. Replanteamos la estructura en función del modelo programático, cuidando la calidad de los datos y siendo más específicos, cuando el resultado aún siendo un documento de excel no contienen campos agrupados, ni colores y todo es definido secuencialmente nos vamos acercando y comprendiendo mejor la estructura que requerimos para adaptarla y relacionar los datos entre sí
+
+![Consolidado_datos](https://ia601500.us.archive.org/29/items/gif_tupale/consolidado_datos.gif)
 ###Crear un grupo de campo
 
 
