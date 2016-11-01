@@ -53,7 +53,7 @@ Para optimizar el uso de la herramienta, primero debemos identificar y resolver 
 
 ![Estructura de datos](https://ia601500.us.archive.org/29/items/gif_tupale/estructura_de_datos.gif)
 
-4. Replanteamos la estructura en función del modelo programático, cuidando la calidad de los datos y siendo más específicos, cuando el resultado aún siendo un documento de excel no contienen campos agrupados, ni colores y todo es definido secuencialmente nos vamos acercando y comprendiendo mejor la estructura que requerimos para adaptarla y relacionar los datos entre sí
+Finalmente, **replanteamos** la estructura en función del modelo programático, cuidando la calidad de los datos y siendo más específicos, cuando el resultado aún siendo un documento de excel no contienen campos agrupados, ni colores y todo es definido secuencialmente nos vamos acercando y comprendiendo mejor la estructura que requerimos para adaptarla y relacionar los datos entre sí
 
 ![Consolidado_datos](https://ia601500.us.archive.org/29/items/gif_tupale/consolidado_datos.gif)
 
@@ -61,6 +61,7 @@ Para optimizar el uso de la herramienta, primero debemos identificar y resolver 
 Al definir la estructura y tener claro los datos que necesitamos podremos crear campos, grupos de campos y formularios con más confianza, igual es posible crearlos sin tener esto muy claro y actualizarlos con base en la prueba y error. Para crear un campo se puede hacer de dos formas, por la opción de *campos* o por la opción de administrar formularios, *Agregar o Quitar campos*, para esta sección vamos con la primera opción
 
 *Para crear un campo*
+
 1. Una vez ingresado como administrador ir a la opción **Campos**
 2. Botón **Crear nuevo campo**
 3. Llenar las características del campo(previamente definidas en la tabla)
